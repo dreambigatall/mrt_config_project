@@ -1,0 +1,50 @@
+{
+    "driverPage": {
+      "title": "Driver Management",
+      "backButton": "Back"
+    },
+    "tableHeaders": {
+      "name": "Driver Name",
+      "location": "Location",
+      "status": "Status",
+      "lastTripDate": "Last Trip"
+    },
+  "filters": {
+    "statusLabel": "Driver Status",
+    "locationLabel": "Location Search",
+    "dateRangeLabel": "Last Trip Date",
+    "dateRange": {
+      "label": "Date Range",
+      "allDates": "All Dates",
+      "last7days": "Last 7 days",
+      "last30days": "Last 30 days",
+      "lastQuarter": "Last quarter",
+      "lastYear": "Last year",
+      "last5Years": "Last 5 years",
+      "custom": "Custom range",
+      "startDate": "Start Date",
+      "endDate": "End Date"
+    }
+  },
+    "export": {
+      "exportButton": "Export",
+      "csv": "Export as CSV",
+      "excel": "Export as Excel",
+      "pdf": "Export as PDF",
+      "quickbooks": "Export for QuickBooks",
+      "fmcsa": "Generate FMCSA PDF",
+      "success": {
+        "csv": "CSV exported successfully!",
+        "excel": "Excel file exported successfully!",
+        "pdf": "PDF exported successfully!",
+        "quickbooks": "QuickBooks format exported successfully!",
+        "fmcsa": "FMCSA PDF generated successfully!"
+      },
+      "error": {
+        "general": "Export failed. Please try again.",
+        "unknown": "Unknown export format",
+        "pdf": "PDF export failed. Please check your browser settings.",
+        "fmcsa": "FMCSA PDF export failed. Please check your browser settings."
+      }
+    }
+  }

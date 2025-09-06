@@ -1,0 +1,60 @@
+{
+  "driverPage": {
+    "title": "Gestión de Conductores",
+    "backButton": "Atrás"
+  },
+  "tableHeaders": {
+    "name": "Nombre del Conductor",
+    "location": "Ubicación",
+    "status": "Estado",
+    "lastTripDate": "Último Viaje"
+  },
+  "filters": {
+    "statusLabel": "Estado del Conductor",
+    "locationLabel": "Búsqueda de Ubicación",
+    "dateRangeLabel": "Fecha del Último Viaje",
+    "dateRange": {
+      "label": "Rango de Fechas",
+      "allDates": "Todas las Fechas",
+      "last7days": "Últimos 7 días",
+      "last30days": "Últimos 30 días",
+      "lastQuarter": "Último trimestre",
+      "lastYear": "Último año",
+      "last5Years": "Últimos 5 años",
+      "custom": "Rango personalizado",
+      "startDate": "Fecha de Inicio",
+      "endDate": "Fecha de Fin"
+    }
+  },
+      "export": {
+      "exportButton": "Exportar",
+      "csv": "Exportar como CSV",
+      "excel": "Exportar como Excel",
+      "pdf": "Exportar como PDF",
+      "quickbooks": "Exportar para QuickBooks",
+      "fmcsa": "Generar PDF FMCSA",
+      "success": {
+        "csv": "¡CSV exportado exitosamente!",
+        "excel": "¡Archivo Excel exportado exitosamente!",
+        "pdf": "¡PDF exportado exitosamente!",
+        "quickbooks": "¡Formato QuickBooks exportado exitosamente!",
+        "fmcsa": "¡PDF FMCSA generado exitosamente!"
+      },
+      "error": {
+        "general": "La exportación falló. Por favor, inténtalo de nuevo.",
+        "unknown": "Formato de exportación desconocido",
+        "pdf": "La exportación PDF falló. Por favor, verifica la configuración de tu navegador.",
+        "fmcsa": "La exportación PDF FMCSA falló. Por favor, verifica la configuración de tu navegador."
+      }
+    },
+  "common": {
+    "all": "Todos",
+    "active": "Activo",
+    "inactive": "Inactivo",
+    "search": "Buscar",
+    "clear": "Limpiar",
+    "apply": "Aplicar",
+    "loading": "Cargando...",
+    "noData": "No hay datos disponibles"
+  }
+}
